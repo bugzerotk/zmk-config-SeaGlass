@@ -164,6 +164,15 @@
 
             tapping-term-ms = <180>;
         };
+
+        td_lang: td_lang {
+            compatible = "zmk,behavior-tap-dance";
+            label = "TD_LANG";
+            #binding-cells = <0>;
+            bindings = <&kp LANGUAGE_1>, <&kp LANGUAGE_1>, <&kp LS(CAPSLOCK)>;
+
+            tapping-term-ms = <200>;
+        };
     };
 
     keymap {
@@ -171,11 +180,11 @@
 
         default_layer {
             bindings = <
-&lt 5 Q                   &kp W         &kp E              &kp R           &kp T                   &kp Y                       &kp U         &kp I                   &kp O                    &lt 4 P
-&lt_tp 2 A                &lt 3 S       &kp D              &kp F           &kp G                   &kp H                       &kp J         &kp K                   &kp L                    &mo 2
-&mt LEFT_SHIFT Z          &kp X         &kp C              &kp V           &kp B                   &kp N                       &kp M         &mt_hp RIGHT_GUI COMMA  &mt_hp RIGHT_ALT PERIOD  &kp RSHFT
-&mt_hp LEFT_SHIFT ESCAPE  &kp LEFT_WIN  &td_lang2_alt_win  &lt_hp 1 SPACE  &mt_hp LCTRL BACKSPACE  &mt_hp RIGHT_CONTROL ENTER  &lt_hp 1 TAB  &lt_hp 3 SPACE          &mo 4                    &lt_hp 3 ESCAPE
-&mkp MB1                  &mkp MB2
+&lt 5 Q                     &kp W     &kp E         &kp R           &kp T                   &kp Y                       &kp U         &kp I                   &kp O                    &lt 4 P
+&lt_tp 2 A                  &lt 3 S   &kp D         &kp F           &kp G                   &kp H                       &kp J         &kp K                   &kp L                    &mo 2
+&mt LEFT_SHIFT Z            &kp X     &kp C         &kp V           &kp B                   &kp N                       &kp M         &mt_hp RIGHT_GUI COMMA  &mt_hp RIGHT_ALT PERIOD  &kp RSHFT
+&mt_hp LEFT_SHIFT LEFT_GUI  &kp TAB   &kp LEFT_ALT  &lt_hp 1 SPACE  &mt_hp LCTRL BACKSPACE  &mt_hp RIGHT_CONTROL ENTER  &lt_hp 1 TAB  &lt_hp 3 SPACE          &mo 4                    &lt_hp 3 ESCAPE
+&mkp MB1                    &mkp MB2
             >;
 
             sensor-bindings = <&encoder_msc_down_up>, <&encoder_msc_left_right>;
@@ -206,7 +215,7 @@
         ARROW {
             bindings = <
 &kp ESCAPE                 &kp LS(INS)       &kp UP_ARROW    &kp PAGE_UP      &kp HOME             &lt 6 INS       &kp SCROLLLOCK  &kp CAPSLOCK              &kp RA(PRINTSCREEN)   &kp RS(INSERT)
-&mt_hp LEFT_CONTROL ENTER  &kp LEFT_CONTROL  &kp LEFT_ARROW  &kp RIGHT_ARROW  &kp TAB              &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW              &kp RIGHT_ARROW       &kp RIGHT_CONTROL
+&mt_hp LEFT_CONTROL ENTER  &kp LEFT_CONTROL  &kp LEFT_ARROW  &kp RIGHT_ARROW  &td_lang             &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW              &kp RIGHT_ARROW       &kp RIGHT_CONTROL
 &kp LEFT_SHIFT             &kp INS           &kp DOWN_ARROW  &kp PAGE_DOWN    &kp END              &kp HOME        &kp PAGE_DOWN   &mt_hp RIGHT_GUI PAGE_UP  &mt_hp RIGHT_ALT END  &kp RIGHT_SHIFT
 &trans                     &trans            &trans          &trans           &mt_hp LCTRL DELETE  &trans          &trans          &trans                    &trans                &trans
 &mkp MB1                   &mkp MB2
