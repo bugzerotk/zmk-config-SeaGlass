@@ -18,7 +18,7 @@
 &mt {
     flavor = "balanced";
     quick-tap-ms = <200>;
-    tapping-term-ms = <180>;
+    tapping-term-ms = <170>;
 };
 
 &lt {
@@ -173,6 +173,17 @@
 
             tapping-term-ms = <200>;
         };
+
+        lt_tp2: lt_tp2 {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_TP2";
+            bindings = <&mo>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <170>;
+            quick-tap-ms = <300>;
+            flavor = "tap-preferred";
+        };
     };
 
     keymap {
@@ -180,10 +191,10 @@
 
         default_layer {
             bindings = <
-&lt 5 Q                 &kp W     &kp E         &kp R           &kp T                   &kp Y                       &kp U         &kp I                   &kp O                    &lt 4 P
-&lt_tp 2 A              &lt 3 S   &kp D         &kp F           &kp G                   &kp H                       &kp J         &kp K                   &kp L                    &mo 2
-&mt LEFT_SHIFT Z        &kp X     &kp C         &kp V           &kp B                   &kp N                       &kp M         &mt_hp RIGHT_GUI COMMA  &mt_hp RIGHT_ALT PERIOD  &kp RSHFT
-&mt_hp LEFT_GUI ESCAPE  &kp TAB   &kp LEFT_ALT  &lt_hp 1 SPACE  &mt_hp LCTRL BACKSPACE  &mt_hp RIGHT_CONTROL ENTER  &lt_hp 1 TAB  &lt_hp 3 SPACE          &td_lang                 &lt_hp 3 ESCAPE
+&lt 5 Q                 &kp W        &kp E         &kp R           &kp T                   &kp Y                       &kp U         &kp I                   &kp O                    &lt 4 P
+&lt_tp 2 A              &lt_tp2 3 S  &kp D         &kp F           &kp G                   &kp H                       &kp J         &kp K                   &kp L                    &mo 2
+&mt LEFT_SHIFT Z        &kp X        &kp C         &kp V           &kp B                   &kp N                       &kp M         &mt_hp RIGHT_GUI COMMA  &mt_hp RIGHT_ALT PERIOD  &kp RSHFT
+&mt_hp LEFT_GUI ESCAPE  &kp TAB      &kp LEFT_ALT  &lt_hp 1 SPACE  &mt_hp LCTRL BACKSPACE  &mt_hp RIGHT_CONTROL ENTER  &lt_hp 1 TAB  &lt_hp 3 SPACE          &td_lang                 &lt_hp 3 ESCAPE
 &mkp MB1                &mkp MB2
             >;
 
