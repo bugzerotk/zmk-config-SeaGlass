@@ -36,7 +36,8 @@
             slot = <1>;
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <16 17>;
-            layers = <0 1>;
+            timeout-ms = <20>;
+            layers = <0>;
             display-name = "left_bracket";
         };
 
@@ -44,7 +45,8 @@
             slot = <2>;
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <17 18>;
-            layers = <0 1>;
+            timeout-ms = <20>;
+            layers = <0>;
             display-name = "right_bracket";
         };
 
@@ -52,7 +54,8 @@
             slot = <3>;
             bindings = <&kp LEFT_BRACE>;
             key-positions = <16 17>;
-            layers = <2 3>;
+            timeout-ms = <20>;
+            layers = <2>;
             display-name = "left_brace";
         };
 
@@ -60,8 +63,45 @@
             slot = <4>;
             bindings = <&kp RIGHT_BRACE>;
             key-positions = <17 18>;
-            layers = <2 3>;
+            timeout-ms = <20>;
+            layers = <2>;
             display-name = "right_brace";
+        };
+
+        open-square-bracket_jis {
+            slot = <5>;
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <16 17>;
+            timeout-ms = <20>;
+            layers = <1>;
+            display-name = "left_bracket_jis";
+        };
+
+        close-square-bracket_jis {
+            slot = <6>;
+            bindings = <&kp BACKSLASH>;
+            key-positions = <17 18>;
+            timeout-ms = <20>;
+            layers = <1>;
+            display-name = "right_bracket_jis";
+        };
+
+        open-curly-bracket_jis {
+            slot = <7>;
+            bindings = <&kp RIGHT_BRACE>;
+            key-positions = <16 17>;
+            timeout-ms = <20>;
+            layers = <3>;
+            display-name = "left_brace_jis";
+        };
+
+        close-curly-bracket_jis {
+            slot = <8>;
+            bindings = <&kp PIPE>;
+            key-positions = <17 18>;
+            timeout-ms = <20>;
+            layers = <3>;
+            display-name = "right_brace_jis";
         };
     };
 
