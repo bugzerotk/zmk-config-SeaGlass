@@ -68,41 +68,41 @@
             display-name = "right_brace";
         };
 
-        open-square-bracket_jis {
-            slot = <5>;
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <16 17>;
-            // timeout-ms = <20>;
-            layers = <1>;
-            display-name = "left_bracket_jis";
-        };
+        // open-square-bracket_jis {
+        //     slot = <5>;
+        //     bindings = <&kp RIGHT_BRACKET>;
+        //     key-positions = <16 17>;
+        //     // timeout-ms = <20>;
+        //     layers = <1>;
+        //     display-name = "left_bracket_jis";
+        // };
 
-        close-square-bracket_jis {
-            slot = <6>;
-            bindings = <&kp BACKSLASH>;
-            key-positions = <17 18>;
-            // timeout-ms = <20>;
-            layers = <1>;
-            display-name = "right_bracket_jis";
-        };
+        // close-square-bracket_jis {
+        //     slot = <6>;
+        //     bindings = <&kp BACKSLASH>;
+        //     key-positions = <17 18>;
+        //     // timeout-ms = <20>;
+        //     layers = <1>;
+        //     display-name = "right_bracket_jis";
+        // };
 
-        open-curly-bracket_jis {
-            slot = <7>;
-            bindings = <&kp RIGHT_BRACE>;
-            key-positions = <16 17>;
-            // timeout-ms = <20>;
-            layers = <3>;
-            display-name = "left_brace_jis";
-        };
+        // open-curly-bracket_jis {
+        //     slot = <7>;
+        //     bindings = <&kp RIGHT_BRACE>;
+        //     key-positions = <16 17>;
+        //     // timeout-ms = <20>;
+        //     layers = <3>;
+        //     display-name = "left_brace_jis";
+        // };
 
-        close-curly-bracket_jis {
-            slot = <8>;
-            bindings = <&kp PIPE>;
-            key-positions = <17 18>;
-            // timeout-ms = <20>;
-            layers = <3>;
-            display-name = "right_brace_jis";
-        };
+        // close-curly-bracket_jis {
+        //     slot = <8>;
+        //     bindings = <&kp PIPE>;
+        //     key-positions = <17 18>;
+        //     // timeout-ms = <20>;
+        //     layers = <3>;
+        //     display-name = "right_brace_jis";
+        // };
     };
 
     macros {
