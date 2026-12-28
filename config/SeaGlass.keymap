@@ -37,6 +37,7 @@
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <16 17>;
             timeout-ms = <35>;
+            require-prior-idle-ms = <120>;
             layers = <0>;
             display-name = "left_bracket";
         };
@@ -46,6 +47,7 @@
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <17 18>;
             timeout-ms = <35>;
+            require-prior-idle-ms = <120>;
             layers = <0>;
             display-name = "right_bracket";
         };
