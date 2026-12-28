@@ -170,17 +170,17 @@
 
         default_layer {
             bindings = <
-&lt 5 Q                 &kp W        &kp E         &kp R           &kp T                   &kp Y                       &kp U         &kp I                   &kp O                    &lt 4 P
+&lt 6 Q                 &kp W      &kp E         &kp R           &kp T                   &kp Y                       &kp U         &kp I                   &kp O                    &lt 7 P
 &lt_tp 4 A              &lt_s 5 S  &kp D         &kp F           &kp G                   &kp H                       &kp J         &kp K                   &kp L                    &mo 4
-&mt LEFT_SHIFT Z        &kp X        &kp C         &kp V           &kp B                   &kp N                       &kp M         &mt_hp RIGHT_GUI COMMA  &mt_hp RIGHT_ALT PERIOD  &kp RSHFT
-&mt_hp LEFT_GUI ESCAPE  &kp TAB      &kp LEFT_ALT  &lt_hp 2 SPACE  &mt_hp LCTRL BACKSPACE  &mt_hp RIGHT_CONTROL ENTER  &lt_hp 2 TAB  &lt_hp 5 SPACE          &td_lang                 &lt_hp 3 ESCAPE
-&mkp MB1                &mkp MB2
+&mt LEFT_SHIFT Z        &kp X      &kp C         &kp V           &kp B                   &kp N                       &kp M         &mt_hp RIGHT_GUI COMMA  &mt_hp RIGHT_ALT PERIOD  &kp RSHFT
+&mt_hp LEFT_GUI ESCAPE  &kp TAB    &kp LEFT_ALT  &lt_hp 2 SPACE  &mt_hp LCTRL BACKSPACE  &mt_hp RIGHT_CONTROL ENTER  &lt_hp 2 TAB  &lt_hp 5 SPACE          &td_lang                 &lt_hp 3 ESCAPE
+                                                                                         &mkp MB1                    &mkp MB2
             >;
 
             sensor-bindings = <&rsr_scroll_ud &rsr_scroll_lr>;
         };
 
-        default_layer_JIS  {
+        default_layer_JIS {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -196,7 +196,7 @@
 &kp LEFT_CONTROL  &kp LANG_ZENKAKUHANKAKU  &kp GRAVE  &kp PLUS    &kp MINUS            &kp SEMICOLON  &kp SINGLE_QUOTE   &kp BACKSLASH               &kp PIPE                       &kp SLASH
 &kp LEFT_SHIFT    &kp LA(GRAVE)            &kp TILDE  &kp EQUAL   &kp UNDERSCORE       &kp COLON      &kp DOUBLE_QUOTES  &mt_hp RIGHT_GUI LESS_THAN  &mt_hp RIGHT_ALT GREATER_THAN  &kp QUESTION
 &trans            &trans                   &trans     &trans      &mt_hp LCTRL DELETE  &trans         &trans             &trans                      &trans                         &trans
-&mkp MB1          &mkp MB2
+                                                                                       &mkp MB1       &mkp MB2
             >;
         };
 
@@ -206,17 +206,17 @@
 &kp LEFT_CONTROL  &kp LANG_ZENKAKUHANKAKU  &kp GRAVE  &kp PLUS    &kp MINUS            &kp SEMICOLON  &kp SINGLE_QUOTE   &kp BACKSLASH               &kp PIPE                       &kp SLASH
 &kp LEFT_SHIFT    &kp LA(GRAVE)            &kp TILDE  &kp EQUAL   &kp UNDERSCORE       &kp COLON      &kp DOUBLE_QUOTES  &mt_hp RIGHT_GUI LESS_THAN  &mt_hp RIGHT_ALT GREATER_THAN  &kp QUESTION
 &trans            &trans                   &trans     &trans      &mt_hp LCTRL DELETE  &trans         &trans             &trans                      &trans                         &trans
-&mkp MB1          &mkp MB2
+                                                                                       &mkp MB1       &mkp MB2
             >;
         };
 
         NUM {
             bindings = <
-&kp SLASH             &kp NUMBER_7  &kp NUMBER_8              &kp NUMBER_9  &kp MINUS         &kp F10  &kp F7  &kp F8               &kp F9               &kp KP_NUMLOCK
-&kp ASTERISK          &kp NUMBER_4  &kp NUMBER_5              &kp NUMBER_6  &kp PLUS          &kp F11  &kp F4  &kp F5               &kp F6               &none
-&mt LEFT_SHIFT EQUAL  &kp NUMBER_1  &kp NUMBER_2              &kp NUMBER_3  &kp ENTER         &kp F12  &kp F1  &mt_hp RIGHT_GUI F2  &mt_hp RIGHT_ALT F3  &kp RSHFT
-&trans                &kp NUMBER_0  &mt_hp LEFT_ALT NUMBER_0  &kp PERIOD    &mt LCTRL DELETE  &trans   &trans  &trans               &trans               &trans
-&mkp MB1              &mkp MB2
+&kp SLASH             &kp NUMBER_7  &kp NUMBER_8              &kp NUMBER_9  &kp MINUS         &kp F10   &kp F7    &kp F8               &kp F9               &kp KP_NUMLOCK
+&kp ASTERISK          &kp NUMBER_4  &kp NUMBER_5              &kp NUMBER_6  &kp PLUS          &kp F11   &kp F4    &kp F5               &kp F6               &none
+&mt LEFT_SHIFT EQUAL  &kp NUMBER_1  &kp NUMBER_2              &kp NUMBER_3  &kp ENTER         &kp F12   &kp F1    &mt_hp RIGHT_GUI F2  &mt_hp RIGHT_ALT F3  &kp RSHFT
+&trans                &kp NUMBER_0  &mt_hp LEFT_ALT NUMBER_0  &kp PERIOD    &mt LCTRL DELETE  &trans    &trans    &trans               &trans               &trans
+                                                                                              &mkp MB1  &mkp MB2
             >;
         };
 
@@ -226,17 +226,17 @@
 &mt_hp LEFT_CONTROL ENTER  &kp LEFT_CONTROL  &kp LEFT_ARROW  &kp RIGHT_ARROW  &td_lang             &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW              &kp RIGHT_ARROW       &kp RIGHT_CONTROL
 &kp LEFT_SHIFT             &kp INS           &kp DOWN_ARROW  &kp PAGE_DOWN    &kp END              &kp HOME        &kp PAGE_DOWN   &mt_hp RIGHT_GUI PAGE_UP  &mt_hp RIGHT_ALT END  &kp RIGHT_SHIFT
 &trans                     &trans            &trans          &trans           &mt_hp LCTRL DELETE  &trans          &trans          &trans                    &trans                &trans
-&mkp MB1                   &mkp MB2
+                                                                                                   &mkp MB1        &mkp MB2
             >;
         };
 
         SHORTCUT {
             bindings = <
-&none           &kp F2    &kp F3  &kp F4  &kp F5  &none   &none   &none          &none          &none
-&none           &none     &none   &none   &none   &none   &none   &none          &none          &none
-&kp LEFT_SHIFT  &none     &none   &none   &none   &none   &none   &kp RIGHT_GUI  &kp RIGHT_ALT  &kp RIGHT_SHIFT
-&trans          &trans    &trans  &trans  &trans  &trans  &trans  &trans         &trans         &trans
-&mkp MB1        &mkp MB2
+&none           &kp F2  &kp F3  &kp F4  &kp F5  &none     &none     &none          &none          &none
+&none           &none   &none   &none   &none   &none     &none     &none          &none          &none
+&kp LEFT_SHIFT  &none   &none   &none   &none   &none     &none     &kp RIGHT_GUI  &kp RIGHT_ALT  &kp RIGHT_SHIFT
+&trans          &trans  &trans  &trans  &trans  &trans    &trans    &trans         &trans         &trans
+                                                &mkp MB1  &mkp MB2
             >;
         };
 
@@ -246,10 +246,9 @@
 &kp ENTER       &none        &kp LEFT_ARROW  &kp RIGHT_ARROW  &none                &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW   &kp RIGHT_ARROW   &none
 &kp LEFT_SHIFT  &none        &kp DOWN_ARROW  &kp PAGE_DOWN    &kp END              &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP    &kp END           &kp RIGHT_SHIFT
 &trans          &trans       &trans          &trans           &mt_hp LCTRL DELETE  &trans          &trans          &trans         &trans            &trans
-&mkp MB1        &mkp MB2
+                                                                                   &mkp MB1        &mkp MB2
             >;
         };
-
 
         SCROLL {
             bindings = <
@@ -263,8 +262,8 @@
 
         CONFIG {
             bindings = <
-&bt BT_CLR_ALL  &bt BT_CLR    &trans        &trans        &trans        &trans       &trans          &trans  &trans  &trans
-&trans          &trans        &trans        &trans        &trans        &trans       &trans          &trans  &trans  &trans
+&bt BT_CLR_ALL  &bt BT_CLR    &trans        &trans        &trans        &trans       &trans          &trans  &trans  &to 1
+&trans          &trans        &trans        &trans        &trans        &trans       &trans          &trans  &trans  &to 0
 &trans          &trans        &trans        &trans        &trans        &trans       &trans          &trans  &trans  &trans
 &bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &bootloader  &studio_unlock  &trans  &trans  &trans
                                                                         &kp LANG2    &kp LANG1
