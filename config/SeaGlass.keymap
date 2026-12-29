@@ -31,7 +31,6 @@
             key-positions = <40 41>;
             display-name = "Middle Click";
         };
-
     };
 
     combos {
@@ -224,8 +223,8 @@
         SYMBOL_JIS {
             bindings = <
 &kp EXCLAMATION   &kp LEFT_BRACKET         &kp HASH        &kp DOLLAR      &kp PERCENT          &kp EQUAL         &kp CARET      &kp DOUBLE_QUOTES           &kp ASTERISK                   &kp LEFT_PARENTHESIS
-&kp LEFT_CONTROL  &kp LANG_ZENKAKUHANKAKU  &kp LEFT_BRACE  &kp PLUS        &kp MINUS            &kp SEMICOLON     &kp AMPERSAND  &kp 0x89                    &kp LS(0x89)                   &kp SLASH
-&kp LEFT_SHIFT    &kp LA(GRAVE)            &kp COLON       &kp UNDERSCORE  &kp LS(0x87)         &kp SINGLE_QUOTE  &kp AT_SIGN    &mt_hp RIGHT_GUI LESS_THAN  &mt_hp RIGHT_ALT GREATER_THAN  &kp QUESTION
+&kp LEFT_CONTROL  &kp LANG_ZENKAKUHANKAKU  &kp LEFT_BRACE  &kp COLON       &kp MINUS            &kp SEMICOLON     &kp AMPERSAND  &kp 0x89                    &kp LS(0x89)                   &kp SLASH
+&kp LEFT_SHIFT    &kp LA(GRAVE)            &kp PLUS        &kp UNDERSCORE  &kp LS(0x87)         &kp SINGLE_QUOTE  &kp AT_SIGN    &mt_hp RIGHT_GUI LESS_THAN  &mt_hp RIGHT_ALT GREATER_THAN  &kp QUESTION
 &trans            &trans                   &trans          &trans          &mt_hp LCTRL DELETE  &trans            &trans         &trans                      &trans                         &trans
                                                                                                 &mkp MB1          &mkp MB2
             >;
