@@ -248,6 +248,10 @@
 &trans                     &trans            &trans          &trans           &mt_hp LCTRL DELETE  &trans          &trans          &trans                    &trans                &trans
                                                                                                    &mkp MB1        &mkp MB2
             >;
+
+            sensor-bindings =
+                <&inc_dec_kp PAGE_UP PAGE_DOWN>,
+                <&inc_dec_kp BACKSPACE DELETE>;
         };
 
         SHORTCUT {
@@ -262,11 +266,11 @@
 
         MOUSE {
             bindings = <
-&kp ESCAPE      &kp LS(INS)  &kp UP_ARROW    &kp PAGE_UP      &kp HOME             &kp ESCAPE      &mkp MB3        &kp C_AC_BACK  &kp C_AC_FORWARD  &none
-&kp ENTER       &none        &kp LEFT_ARROW  &kp RIGHT_ARROW  &none                &kp LEFT_ARROW  &kp DOWN_ARROW  &kp UP_ARROW   &kp RIGHT_ARROW   &none
-&kp LEFT_SHIFT  &none        &kp DOWN_ARROW  &kp PAGE_DOWN    &kp END              &kp HOME        &kp PAGE_DOWN   &kp PAGE_UP    &kp END           &kp RIGHT_SHIFT
-&trans          &trans       &trans          &trans           &mt_hp LCTRL DELETE  &trans          &trans          &trans         &trans            &trans
-                                                                                   &mkp MB1        &mkp MB2
+&kp ESCAPE      &kp LS(INS)  &kp UP_ARROW    &kp PAGE_UP      &kp HOME             &lt_tp 9 ESCAPE  &mkp MB3        &kp C_AC_BACK  &kp C_AC_FORWARD  &none
+&kp ENTER       &none        &kp LEFT_ARROW  &kp RIGHT_ARROW  &none                &kp LEFT_ARROW   &kp DOWN_ARROW  &kp UP_ARROW   &kp RIGHT_ARROW   &none
+&kp LEFT_SHIFT  &none        &kp DOWN_ARROW  &kp PAGE_DOWN    &kp END              &kp HOME         &kp PAGE_DOWN   &kp PAGE_UP    &kp END           &kp RIGHT_SHIFT
+&trans          &trans       &trans          &trans           &mt_hp LCTRL DELETE  &trans           &trans          &trans         &trans            &trans
+                                                                                   &mkp MB1         &mkp MB2
             >;
         };
 
