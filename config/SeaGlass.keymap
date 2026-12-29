@@ -32,27 +32,27 @@
             display-name = "Middle Click";
         };
 
-        open-square-bracket {
-            slot = <1>;
-            bindings = <&kp LEFT_BRACKET>;
-            key-positions = <16 17>;
-            timeout-ms = <35>;
-            require-prior-idle-ms = <120>;
-            slow-release;
-            layers = <0>;
-            display-name = "left_bracket";
-        };
+        // open-square-bracket {
+        //     slot = <1>;
+        //     bindings = <&kp LEFT_BRACKET>;
+        //     key-positions = <16 17>;
+        //     timeout-ms = <35>;
+        //     require-prior-idle-ms = <120>;
+        //     slow-release;
+        //     layers = <0>;
+        //     display-name = "left_bracket";
+        // };
 
-        close-square-bracket {
-            slot = <2>;
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <17 18>;
-            timeout-ms = <35>;
-            require-prior-idle-ms = <120>;
-            slow-release;
-            layers = <0>;
-            display-name = "right_bracket";
-        };
+        // close-square-bracket {
+        //     slot = <2>;
+        //     bindings = <&kp RIGHT_BRACKET>;
+        //     key-positions = <17 18>;
+        //     timeout-ms = <35>;
+        //     require-prior-idle-ms = <120>;
+        //     slow-release;
+        //     layers = <0>;
+        //     display-name = "right_bracket";
+        // };
 
         // open-curly-bracket {
         //     slot = <3>;
@@ -107,6 +107,34 @@
         //     layers = <3>;
         //     display-name = "right_brace_jis";
         // };
+    };
+
+    combos {
+        compatible = "zmk,combos";
+
+        open-square-bracket {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <16 17>;
+            layers = <0>;
+        };
+
+        close-square-bracket {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <17 18>;
+            layers = <0>;
+        };
+
+        open-curly-bracket {
+            bindings = <&kp LEFT_BRACE>;
+            key-positions = <16 17>;
+            layers = <2>;
+        };
+
+        close-curly-bracket {
+            bindings = <&kp RIGHT_BRACE>;
+            key-positions = <17 18>;
+            layers = <2>;
+        };
     };
 
     macros {
